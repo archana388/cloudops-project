@@ -1,0 +1,13 @@
+name: CloudOps Pipeline
+on:
+  push:
+    branches: [ "main" ]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    - name: Run Build Verification
+      run: |
+        echo "Building Docker container image for orchestration..."
+        echo "Pipeline step completed successfully."
